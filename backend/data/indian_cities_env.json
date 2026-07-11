@@ -1,0 +1,102 @@
+{
+    "Delhi": {
+        "water_hardness_ppm": 350,
+        "aqi_dust_index": 180,
+        "avg_tds": 450
+    },
+    "Mumbai": {
+        "water_hardness_ppm": 60,
+        "aqi_dust_index": 75,
+        "avg_tds": 90
+    },
+    "Bengaluru": {
+        "water_hardness_ppm": 220,
+        "aqi_dust_index": 65,
+        "avg_tds": 280
+    },
+    "Chennai": {
+        "water_hardness_ppm": 400,
+        "aqi_dust_index": 85,
+        "avg_tds": 520
+    },
+    "Kolkata": {
+        "water_hardness_ppm": 150,
+        "aqi_dust_index": 110,
+        "avg_tds": 200
+    },
+    "Hyderabad": {
+        "water_hardness_ppm": 250,
+        "aqi_dust_index": 95,
+        "avg_tds": 320
+    },
+    "Pune": {
+        "water_hardness_ppm": 120,
+        "aqi_dust_index": 70,
+        "avg_tds": 150
+    },
+    "Ahmedabad": {
+        "water_hardness_ppm": 300,
+        "aqi_dust_index": 130,
+        "avg_tds": 380
+    },
+    "Jaipur": {
+        "water_hardness_ppm": 280,
+        "aqi_dust_index": 120,
+        "avg_tds": 350
+    },
+    "Lucknow": {
+        "water_hardness_ppm": 240,
+        "aqi_dust_index": 140,
+        "avg_tds": 310
+    },
+    "Surat": {
+        "water_hardness_ppm": 180,
+        "aqi_dust_index": 90,
+        "avg_tds": 240
+    },
+    "Kanpur": {
+        "water_hardness_ppm": 320,
+        "aqi_dust_index": 160,
+        "avg_tds": 410
+    },
+    "Patna": {
+        "water_hardness_ppm": 270,
+        "aqi_dust_index": 150,
+        "avg_tds": 360
+    },
+    "Indore": {
+        "water_hardness_ppm": 210,
+        "aqi_dust_index": 85,
+        "avg_tds": 270
+    },
+    "Bhopal": {
+        "water_hardness_ppm": 190,
+        "aqi_dust_index": 80,
+        "avg_tds": 250
+    },
+    "Ludhiana": {
+        "water_hardness_ppm": 260,
+        "aqi_dust_index": 135,
+        "avg_tds": 335
+    },
+    "Agra": {
+        "water_hardness_ppm": 340,
+        "aqi_dust_index": 155,
+        "avg_tds": 430
+    },
+    "Vadodara": {
+        "water_hardness_ppm": 230,
+        "aqi_dust_index": 95,
+        "avg_tds": 290
+    },
+    "Kochi": {
+        "water_hardness_ppm": 40,
+        "aqi_dust_index": 50,
+        "avg_tds": 60
+    },
+    "Coimbatore": {
+        "water_hardness_ppm": 90,
+        "aqi_dust_index": 55,
+        "avg_tds": 120
+    }
+}
